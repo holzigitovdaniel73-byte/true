@@ -1,0 +1,84 @@
+/* .content{
+    width: 500px;
+    height: 300px;
+    border: 2px solid black;
+    border-radius: 16px;
+    background-color: aqua;
+    margin: 0 auto;
+    box-shadow: 10px 10px 10px  10px;
+}
+.content h1{
+    text-align: center;
+    font-size: 32px;
+    color: white;
+    
+}
+
+#increment{
+width: 100px;
+height: 40px;
+border: 2px solid red;
+background-color: blue;
+border-radius: 10px;
+ color: white;
+}
+#decrement{
+    width: 100px;
+    height: 40px;
+    border: 2px solid red;
+    background-color: blue;
+    border-radius: 10px;
+    color: white;
+}
+#count{
+font-size: 32px;
+padding: 0px 40px
+
+} */
+  .content{
+    width: 500px;
+   padding: 20px;
+    border-radius: 12px;
+    margin: 0 auto;
+    box-shadow: 0px 4px 10px;
+}
+button{
+    padding: 10px 40px;
+    background-color: rgb(149, 27, 27);
+    font-size: 24px;
+    color: white;
+    cursor: pointer;
+    border-radius: 22px;
+    border: none;
+}
+.counter{
+    display: flex;
+    justify-content: space-evenly;
+}
+#count{
+    font-size: 26px;
+    font-weight: 900;
+}
+.container{
+    position: relative;
+    width: 600px;
+    height: 600px;
+    border: 2px solid rgb(28, 13, 61);
+    margin: 0 auto;
+}
+.item{
+    position: absolute;
+    width: 80px;
+    height: 80px;
+    background-color: blue;
+    border-radius: 16px;
+
+}
+.cube{
+    position: absolute;
+    width: 80px;
+    height: 80px;
+    background-color: blue;
+    border-radius: 16px;
+
+}
